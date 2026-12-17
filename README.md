@@ -33,7 +33,7 @@ The site uses a dark-studio theme. Three.js (r128) loads from public CDNs with m
 
 ## Contact form
 
-The `#contact` section has a project query form backed by Web3Forms: name, email, and project description, with a honeypot anti-spam field. It posts to `https://api.web3forms.com/submit` and shows inline feedback on success or failure. The Web3Forms access key in `index.html` is a public client-side key.
+The `#contact` section has a project query form with inline feedback on success or failure.
 
 ## Structure
 
@@ -43,7 +43,6 @@ styles.css      Dark-studio styling
 script.js       Three.js scene, chapter logic, contact form
 models/         Open-source GLB models used by the 3D scene
 ASSETS.md       Model provenance, licenses, loading details
-LINKEDIN.md     Notes on LinkedIn presence
 RENDER.md       Notes on the retired Render hosting
 is-a-dev/       Retired is-a.dev subdomain paperwork (historical)
 ```
@@ -55,6 +54,10 @@ python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000 in a browser. No build, no dependencies.
+
+## Support
+
+The Darren Labs site is maintained by Darren Labs. Use [GitHub Issues](https://github.com/DarthSandD/darren-labs-site/issues) for bugs and feature requests. For Darren Labs projects and contact routes, see [darrenlabs.pages.dev](https://darrenlabs.pages.dev/).
 
 ## License
 
